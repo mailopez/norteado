@@ -1,0 +1,278 @@
+{
+ "_explicacion": [
+  "Tramos entre estaciones seguidas (el grafo los pone en los dos sentidos). minutos = coste g del tramo.",
+  "Minutos sacados de Google Maps (Transporte público, horarios publicados por Metrorrey), consultado el 30/11/2026: hora de paso por cada parada en un viaje de ida y otro de vuelta de cada línea. Cada tramo es la media de ida y vuelta.",
+  "Google redondea las horas al minuto, así que cada tramo suelto tiene un error de hasta ±0,5 min; el total de cada línea sí es fiable: L1 33 min (San Bernabé-Exposición), L2 23 min, L3 13 min.",
+  "Talleres-San Bernabé: Google no tiene Talleres como parada; se ponen 2 min (estimación, como los tramos vecinos de longitud parecida).",
+  "metros: distancia en línea recta entre las coordenadas de estaciones.json, solo informativa.",
+  "Tramo más rápido en línea recta: Los Ángeles-Hospital Metropolitano, 74.5 km/h (1 min redondeado para 1,24 km). Por eso la heurística usa 75 km/h (admisible)."
+ ],
+ "conexiones": [
+  {
+   "desde": "Talleres",
+   "hasta": "San Bernabé",
+   "linea": 1,
+   "minutos": 2,
+   "metros": 716
+  },
+  {
+   "desde": "San Bernabé",
+   "hasta": "Unidad Modelo",
+   "linea": 1,
+   "minutos": 2,
+   "metros": 975
+  },
+  {
+   "desde": "Unidad Modelo",
+   "hasta": "Aztlán",
+   "linea": 1,
+   "minutos": 2,
+   "metros": 1316
+  },
+  {
+   "desde": "Aztlán",
+   "hasta": "Penitenciaría",
+   "linea": 1,
+   "minutos": 2,
+   "metros": 1108
+  },
+  {
+   "desde": "Penitenciaría",
+   "hasta": "Alfonso Reyes",
+   "linea": 1,
+   "minutos": 2,
+   "metros": 803
+  },
+  {
+   "desde": "Alfonso Reyes",
+   "hasta": "Mitras",
+   "linea": 1,
+   "minutos": 2,
+   "metros": 1173
+  },
+  {
+   "desde": "Mitras",
+   "hasta": "Simón Bolívar",
+   "linea": 1,
+   "minutos": 2,
+   "metros": 729
+  },
+  {
+   "desde": "Simón Bolívar",
+   "hasta": "Hospital",
+   "linea": 1,
+   "minutos": 1,
+   "metros": 795
+  },
+  {
+   "desde": "Hospital",
+   "hasta": "Edison",
+   "linea": 1,
+   "minutos": 3,
+   "metros": 1195
+  },
+  {
+   "desde": "Edison",
+   "hasta": "Central",
+   "linea": 1,
+   "minutos": 1,
+   "metros": 919
+  },
+  {
+   "desde": "Central",
+   "hasta": "Cuauhtémoc",
+   "linea": 1,
+   "minutos": 2,
+   "metros": 757
+  },
+  {
+   "desde": "Cuauhtémoc",
+   "hasta": "Del Golfo",
+   "linea": 1,
+   "minutos": 2,
+   "metros": 1039
+  },
+  {
+   "desde": "Del Golfo",
+   "hasta": "Félix U. Gómez",
+   "linea": 1,
+   "minutos": 2,
+   "metros": 1007
+  },
+  {
+   "desde": "Félix U. Gómez",
+   "hasta": "Arena Monterrey",
+   "linea": 1,
+   "minutos": 2,
+   "metros": 863
+  },
+  {
+   "desde": "Arena Monterrey",
+   "hasta": "Y Griega",
+   "linea": 1,
+   "minutos": 1.5,
+   "metros": 875
+  },
+  {
+   "desde": "Y Griega",
+   "hasta": "Eloy Cavazos",
+   "linea": 1,
+   "minutos": 2.5,
+   "metros": 1564
+  },
+  {
+   "desde": "Eloy Cavazos",
+   "hasta": "Lerdo de Tejada",
+   "linea": 1,
+   "minutos": 2.5,
+   "metros": 1142
+  },
+  {
+   "desde": "Lerdo de Tejada",
+   "hasta": "Exposición",
+   "linea": 1,
+   "minutos": 1.5,
+   "metros": 724
+  },
+  {
+   "desde": "Sendero",
+   "hasta": "Santiago Tapia",
+   "linea": 2,
+   "minutos": 2,
+   "metros": 1079
+  },
+  {
+   "desde": "Santiago Tapia",
+   "hasta": "San Nicolás",
+   "linea": 2,
+   "minutos": 1,
+   "metros": 776
+  },
+  {
+   "desde": "San Nicolás",
+   "hasta": "Anáhuac",
+   "linea": 2,
+   "minutos": 3,
+   "metros": 1442
+  },
+  {
+   "desde": "Anáhuac",
+   "hasta": "Universidad",
+   "linea": 2,
+   "minutos": 3,
+   "metros": 1856
+  },
+  {
+   "desde": "Universidad",
+   "hasta": "Niños Héroes",
+   "linea": 2,
+   "minutos": 2,
+   "metros": 850
+  },
+  {
+   "desde": "Niños Héroes",
+   "hasta": "Regina",
+   "linea": 2,
+   "minutos": 2,
+   "metros": 1079
+  },
+  {
+   "desde": "Regina",
+   "hasta": "General Anaya",
+   "linea": 2,
+   "minutos": 3,
+   "metros": 1246
+  },
+  {
+   "desde": "General Anaya",
+   "hasta": "Cuauhtémoc",
+   "linea": 2,
+   "minutos": 2,
+   "metros": 1205
+  },
+  {
+   "desde": "Cuauhtémoc",
+   "hasta": "Alameda",
+   "linea": 2,
+   "minutos": 2,
+   "metros": 1029
+  },
+  {
+   "desde": "Alameda",
+   "hasta": "Fundadores",
+   "linea": 2,
+   "minutos": 1,
+   "metros": 494
+  },
+  {
+   "desde": "Fundadores",
+   "hasta": "Padre Mier",
+   "linea": 2,
+   "minutos": 1,
+   "metros": 600
+  },
+  {
+   "desde": "Padre Mier",
+   "hasta": "General I. Zaragoza",
+   "linea": 2,
+   "minutos": 1,
+   "metros": 531
+  },
+  {
+   "desde": "General I. Zaragoza",
+   "hasta": "Santa Lucía",
+   "linea": 3,
+   "minutos": 2,
+   "metros": 1197
+  },
+  {
+   "desde": "Santa Lucía",
+   "hasta": "Colonia Obrera",
+   "linea": 3,
+   "minutos": 2,
+   "metros": 872
+  },
+  {
+   "desde": "Colonia Obrera",
+   "hasta": "Félix U. Gómez",
+   "linea": 3,
+   "minutos": 1,
+   "metros": 622
+  },
+  {
+   "desde": "Félix U. Gómez",
+   "hasta": "Metalúrgicos",
+   "linea": 3,
+   "minutos": 1.5,
+   "metros": 681
+  },
+  {
+   "desde": "Metalúrgicos",
+   "hasta": "Colonia Moderna",
+   "linea": 3,
+   "minutos": 2.5,
+   "metros": 1188
+  },
+  {
+   "desde": "Colonia Moderna",
+   "hasta": "Ruiz Cortines",
+   "linea": 3,
+   "minutos": 1,
+   "metros": 536
+  },
+  {
+   "desde": "Ruiz Cortines",
+   "hasta": "Los Ángeles",
+   "linea": 3,
+   "minutos": 2,
+   "metros": 702
+  },
+  {
+   "desde": "Los Ángeles",
+   "hasta": "Hospital Metropolitano",
+   "linea": 3,
+   "minutos": 1,
+   "metros": 1241
+  }
+ ]
+}

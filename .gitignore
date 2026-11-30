@@ -1,0 +1,9 @@
+# Entorno virtual de Python (cada una tiene el suyo)
+.venv/
+# Cachés de Python
+__pycache__/
+*.pyc
+# Sistema / editor / builds
+.DS_Store
+.vscode/
+build/

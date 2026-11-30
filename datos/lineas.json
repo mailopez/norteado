@@ -1,0 +1,72 @@
+{
+ "_explicacion": [
+  "Color y orden de estaciones de cada línea (de un extremo al otro, como en el enunciado). longitud_km: Wikipedia (es), artículo 'Metrorrey'."
+ ],
+ "lineas": [
+  {
+   "numero": 1,
+   "nombre": "Línea 1",
+   "color": "#F7C843",
+   "longitud_km": 18.5,
+   "estaciones": [
+    "Talleres",
+    "San Bernabé",
+    "Unidad Modelo",
+    "Aztlán",
+    "Penitenciaría",
+    "Alfonso Reyes",
+    "Mitras",
+    "Simón Bolívar",
+    "Hospital",
+    "Edison",
+    "Central",
+    "Cuauhtémoc",
+    "Del Golfo",
+    "Félix U. Gómez",
+    "Arena Monterrey",
+    "Y Griega",
+    "Eloy Cavazos",
+    "Lerdo de Tejada",
+    "Exposición"
+   ]
+  },
+  {
+   "numero": 2,
+   "nombre": "Línea 2",
+   "color": "#7ACBA8",
+   "longitud_km": 13.75,
+   "estaciones": [
+    "Sendero",
+    "Santiago Tapia",
+    "San Nicolás",
+    "Anáhuac",
+    "Universidad",
+    "Niños Héroes",
+    "Regina",
+    "General Anaya",
+    "Cuauhtémoc",
+    "Alameda",
+    "Fundadores",
+    "Padre Mier",
+    "General I. Zaragoza"
+   ]
+  },
+  {
+   "numero": 3,
+   "nombre": "Línea 3",
+   "color": "#EE4D3A",
+   "longitud_km": 7.5,
+   "estaciones": [
+    "General I. Zaragoza",
+    "Santa Lucía",
+    "Colonia Obrera",
+    "Félix U. Gómez",
+    "Metalúrgicos",
+    "Colonia Moderna",
+    "Ruiz Cortines",
+    "Los Ángeles",
+    "Hospital Metropolitano"
+   ]
+  }
+ ]
+}
