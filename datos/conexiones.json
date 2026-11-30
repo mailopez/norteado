@@ -1,12 +1,4 @@
 {
- "_explicacion": [
-  "Tramos entre estaciones seguidas (el grafo los pone en los dos sentidos). minutos = coste g del tramo.",
-  "Minutos sacados de Google Maps (Transporte público, horarios publicados por Metrorrey), consultado el 30/11/2026: hora de paso por cada parada en un viaje de ida y otro de vuelta de cada línea. Cada tramo es la media de ida y vuelta.",
-  "Google redondea las horas al minuto, así que cada tramo suelto tiene un error de hasta ±0,5 min; el total de cada línea sí es fiable: L1 33 min (San Bernabé-Exposición), L2 23 min, L3 13 min.",
-  "Talleres-San Bernabé: Google no tiene Talleres como parada; se ponen 2 min (estimación, como los tramos vecinos de longitud parecida).",
-  "metros: distancia en línea recta entre las coordenadas de estaciones.json, solo informativa.",
-  "Tramo más rápido en línea recta: Los Ángeles-Hospital Metropolitano, 74.5 km/h (1 min redondeado para 1,24 km). Por eso la heurística usa 75 km/h (admisible)."
- ],
  "conexiones": [
   {
    "desde": "Talleres",

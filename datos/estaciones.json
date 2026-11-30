@@ -1,10 +1,4 @@
 {
- "_explicacion": [
-  "Nombres, líneas y coordenadas: Wikipedia (en) 'List of Metrorrey stations' (L1 y L2) y el artículo de cada estación; consultado 27-30/11/2026.",
-  "Coordenadas de la L3 (menos Félix U. Gómez y Zaragoza): Google Maps, ficha de cada estación, consultado 30/11/2026 (Wikipedia no las da). Las del PDF del grupo estaban a menos de 180 m.",
-  "ascensor: plano oficial de Metrorrey 'Mapa de Red' (https://metrorrey.mx/_files/ugd/f8686c_3a1ac255874446c792bd7bc5a7ac9437.pdf, consultado 30/11/2026), que marca cada estación con o sin elevador. 16 estaciones con elevador. Cuauhtémoc y General I. Zaragoza solo tienen escaleras eléctricas, así que en modo accesible solo se puede cambiar de línea en Félix U. Gómez.",
-  "nivel: Wikipedia (en)."
- ],
  "estaciones": [
   {
    "nombre": "Talleres",

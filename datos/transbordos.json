@@ -1,9 +1,4 @@
 {
- "_explicacion": [
-  "Minutos andando de un andén a otro (la espera del tren nuevo se calcula aparte con horarios.json).",
-  "Estimación: ninguna fuente pública da estos tiempos. Se toma el punto medio de los rangos que apuntó el grupo (Cuauhtémoc 3-5 min, Félix U. Gómez 2-4, General I. Zaragoza 1-2).",
-  "accesible: si hay elevador según el plano oficial de Metrorrey. Solo Félix U. Gómez; Cuauhtémoc y Zaragoza solo tienen escaleras eléctricas."
- ],
  "transbordos": [
   {
    "estacion": "Cuauhtémoc",

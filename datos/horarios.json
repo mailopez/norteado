@@ -1,11 +1,4 @@
 {
- "_explicacion": [
-  "Horario normal 05:00-24:00 todos los días: Posta (12/08/2025, 'de 5:00 am a 12:00 am') y México Desconocido (25/07/2022).",
-  "dias_especiales (mes-día): horarios que anunció Metrorrey para Navidad 2025 y Año Nuevo 2026, según Posta (23/12/2025 y 31/12/2025, que cita la publicación de Metrorrey en Facebook): 24 y 31 dic cierra a las 23:00; 25 dic y 1 ene abre a las 7:00. Se supone que se repiten cada año. Horarios de eventos puntuales (p. ej. 15 y 16 sept 2026 por la Macro Fiesta Mexicana) no se incluyen.",
-  "Frecuencia oficial de Metrorrey (presentación 'Metrorrey: situación actual y perspectiva futura', Expo Rail 2022, AMF): L1 5,4 min, L2 6,0, L3 6,0. Se usa la misma todo el día.",
-  "No se usan franjas (pico/valle) porque ninguna fuente fiable da sus horas ni su frecuencia. Google Maps tampoco: da 'cada 4 min' a cualquier hora.",
-  "La espera media al subir a un tren = frecuencia / 2."
- ],
  "apertura": "05:00",
  "cierre": "24:00",
  "frecuencia_min": {

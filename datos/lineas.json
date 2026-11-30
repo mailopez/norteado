@@ -1,7 +1,4 @@
 {
- "_explicacion": [
-  "Color y orden de estaciones de cada línea (de un extremo al otro, como en el enunciado). longitud_km: Wikipedia (es), artículo 'Metrorrey'."
- ],
  "lineas": [
   {
    "numero": 1,
