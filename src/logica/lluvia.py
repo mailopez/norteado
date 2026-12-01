@@ -1,8 +1,7 @@
 import math
 
-# datos de metrorrey: con lluvia los trenes van como mucho a 50 km/h (cuestionario de lluvias 2019)
-# y normalmente a 80, acelerando y frenando a 1 m/s2 (especificacion de los trenes MR-2014-001)
-VELOCIDAD_NORMAL_KMH = 80
+# datos de metrorrey: con lluvia los trenes van como mucho a 50 km/h 
+# y normalmente a 80, acelerando y frenando a 1 m/s2 
 VELOCIDAD_LLUVIA_KMH = 50
 ACELERACION = 1.0
 FRENADO = 1.0

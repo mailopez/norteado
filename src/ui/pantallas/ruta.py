@@ -82,7 +82,7 @@ def vista_ruta(app):
     if ruta is None:
         volver = ft.IconButton(ft.Icons.ARROW_BACK, icon_color=tema.NEGRO, on_click=lambda e: app.ir_a("inicio"),
                                tooltip="Volver")
-        return ft.Container(ft.Column([volver, mascota("saludo", 180),
+        return ft.Container(ft.Column([volver, mascota("saludo", alto=180),
                                        ft.Text("Todavía no has trazado ninguna ruta.", color=tema.GRIS)],
                                       horizontal_alignment=ft.CrossAxisAlignment.CENTER), padding=20)
 

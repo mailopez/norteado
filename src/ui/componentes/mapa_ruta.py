@@ -133,7 +133,7 @@ def obstaculos_ruta(ruta, punto):
     return cajas
 
 
-def buscar_hueco(x, y, w, h, distancias, ocupado, ancho, alto, margen_arriba=0):
+def buscar_hueco(x, y, w, h, distancias, ocupado, ancho, alto, margen_arriba):
     # prueba sitios alrededor de (x, y) cada vez mas lejos hasta que uno este libre
     candidatos = []
     for d in distancias:

@@ -2,7 +2,7 @@
 
 
 class Parada:
-    def __init__(self, estacion, linea, ascensor, minuto=0):
+    def __init__(self, estacion, linea, ascensor, minuto):
         self.estacion = estacion
         self.linea = linea              # la linea en la que vas en esta estacion
         self.ascensor = ascensor
@@ -12,7 +12,7 @@ class Parada:
 
 
 class Ruta:
-    def __init__(self, paradas, minutos, preferencia="rapida"):
+    def __init__(self, paradas, minutos, preferencia):
         self.paradas = paradas
         self.minutos = minutos
         self.preferencia = preferencia

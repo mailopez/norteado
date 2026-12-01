@@ -75,4 +75,4 @@ def linea_tiempo(ruta):
         siguiente_linea = p.transbordo_a or (ruta.paradas[i + 1].linea if i < ultima else None)
         color = tema.COLOR_LINEA[siguiente_linea] if siguiente_linea else None
         filas.append(fila(p, tipo, color, numero))
-    return tema.tarjeta(ft.Column(filas, spacing=0), padding=20)
+    return tema.tarjeta(ft.Column(filas, spacing=0))

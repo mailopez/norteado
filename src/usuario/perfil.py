@@ -6,12 +6,11 @@ ARCHIVO = Path.home() / ".norteado" / "perfil.json"
 
 
 class Perfil:
-    def __init__(self, archivo=ARCHIVO):
-        self.archivo = archivo
+    def __init__(self):
         datos = {}
-        if archivo.exists():
+        if ARCHIVO.exists():
             try:
-                datos = json.loads(archivo.read_text(encoding="utf-8"))
+                datos = json.loads(ARCHIVO.read_text(encoding="utf-8"))
             except (json.JSONDecodeError, OSError):
                 pass  # si el archivo esta roto empezamos de cero
         self.nombre = datos.get("nombre")
@@ -20,8 +19,8 @@ class Perfil:
 
     def guardar(self):
         datos = {"nombre": self.nombre, "favoritos": self.favoritos, "recientes": self.recientes}
-        self.archivo.parent.mkdir(parents=True, exist_ok=True)
-        self.archivo.write_text(json.dumps(datos, ensure_ascii=False, indent=2), encoding="utf-8")
+        ARCHIVO.parent.mkdir(parents=True, exist_ok=True)
+        ARCHIVO.write_text(json.dumps(datos, ensure_ascii=False, indent=2), encoding="utf-8")
 
     def guardar_nombre(self, nombre):
         self.nombre = nombre.strip()

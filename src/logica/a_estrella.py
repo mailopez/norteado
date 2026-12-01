@@ -8,7 +8,7 @@ from src.logica.modelos import Parada, Ruta
 
 
 #implementamos el algoritmo A*
-def rutaMasCorta(redMetro, horarios, estacion1, estacion2, fechaExac, preferencia, llueve=False):
+def rutaMasCorta(redMetro, horarios, estacion1, estacion2, fechaExac, preferencia, llueve):
     def h(estacion):
         return heuristica(redMetro, estacion, estacion2)
 

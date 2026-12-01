@@ -29,13 +29,12 @@ def crear_tema():
     return ft.Theme(color_scheme_seed=CORAL, font_family=LETRA)
 
 
-def titulo(normal, cursiva, tamano=32, final=""):
+def titulo(normal, cursiva, tamano=32):
     # el titulo con un trozo en cursiva, como Hola, Mai
     return ft.Text(spans=[
         ft.TextSpan(normal, ft.TextStyle(size=tamano, weight=ft.FontWeight.W_800, color=NEGRO)),
         ft.TextSpan(cursiva, ft.TextStyle(size=tamano, font_family=LETRA_CURSIVA,
                                          italic=True, color=CORAL)),
-        ft.TextSpan(final, ft.TextStyle(size=tamano, weight=ft.FontWeight.W_800, color=NEGRO)),
     ])
 
 
@@ -57,10 +56,10 @@ def logo(tamano=44, al_pulsar=None):
     )
 
 
-def cabecera(antes, normal, cursiva, final="", derecha=None):
+def cabecera(antes, normal, cursiva, derecha):
     return ft.Row(
-        [ft.Column([antetitulo(antes), titulo(normal, cursiva, final=final)], spacing=2),
-         derecha or logo()],
+        [ft.Column([antetitulo(antes), titulo(normal, cursiva)], spacing=2),
+         derecha],
         alignment=ft.MainAxisAlignment.SPACE_BETWEEN,
     )
 
@@ -91,10 +90,10 @@ def pastilla(texto, activa, al_pulsar, icono=None):
                         padding=ft.Padding.symmetric(vertical=6, horizontal=10), on_click=al_pulsar)
 
 
-def boton_negro(texto, al_pulsar, icono=ft.Icons.ARROW_FORWARD):
+def boton_negro(texto, al_pulsar):
     return ft.Container(
         ft.Row([ft.Text(texto, color=ft.Colors.WHITE, weight=ft.FontWeight.W_700),
-                ft.Icon(icono, color=ft.Colors.WHITE)], alignment=ft.MainAxisAlignment.SPACE_BETWEEN),
+                ft.Icon(ft.Icons.ARROW_FORWARD, color=ft.Colors.WHITE)], alignment=ft.MainAxisAlignment.SPACE_BETWEEN),
         bgcolor=NEGRO, border_radius=14, padding=ft.Padding.symmetric(vertical=12, horizontal=18),
         on_click=al_pulsar,
     )
