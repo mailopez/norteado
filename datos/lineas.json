@@ -1,10 +1,7 @@
 {
  "lineas": [
   {
-   "numero": 1,
-   "nombre": "Línea 1",
    "color": "#F7C843",
-   "longitud_km": 18.5,
    "estaciones": [
     "Talleres",
     "San Bernabé",
@@ -28,10 +25,7 @@
    ]
   },
   {
-   "numero": 2,
-   "nombre": "Línea 2",
    "color": "#7ACBA8",
-   "longitud_km": 13.75,
    "estaciones": [
     "Sendero",
     "Santiago Tapia",
@@ -49,10 +43,7 @@
    ]
   },
   {
-   "numero": 3,
-   "nombre": "Línea 3",
    "color": "#EE4D3A",
-   "longitud_km": 7.5,
    "estaciones": [
     "General I. Zaragoza",
     "Santa Lucía",

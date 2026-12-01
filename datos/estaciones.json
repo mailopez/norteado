@@ -7,11 +7,7 @@
    ],
    "lat": 25.75389,
    "lon": -100.36528,
-   "nivel": "superficie",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): sin elevador ni escaleras eléctricas"
+   "ascensor": false
   },
   {
    "nombre": "San Bernabé",
@@ -20,11 +16,7 @@
    ],
    "lat": 25.74833,
    "lon": -100.36167,
-   "nivel": "elevada",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): solo escaleras eléctricas, sin elevador"
+   "ascensor": false
   },
   {
    "nombre": "Unidad Modelo",
@@ -33,11 +25,7 @@
    ],
    "lat": 25.74194,
    "lon": -100.355,
-   "nivel": "elevada",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): sin elevador ni escaleras eléctricas"
+   "ascensor": false
   },
   {
    "nombre": "Aztlán",
@@ -46,11 +34,7 @@
    ],
    "lat": 25.73222,
    "lon": -100.3475,
-   "nivel": "elevada",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): sin elevador ni escaleras eléctricas"
+   "ascensor": false
   },
   {
    "nombre": "Penitenciaría",
@@ -59,11 +43,7 @@
    ],
    "lat": 25.72333,
    "lon": -100.3425,
-   "nivel": "elevada",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): sin elevador ni escaleras eléctricas"
+   "ascensor": false
   },
   {
    "nombre": "Alfonso Reyes",
@@ -72,11 +52,7 @@
    ],
    "lat": 25.71611,
    "lon": -100.3425,
-   "nivel": "elevada",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): sin elevador ni escaleras eléctricas"
+   "ascensor": false
   },
   {
    "nombre": "Mitras",
@@ -85,11 +61,7 @@
    ],
    "lat": 25.70556,
    "lon": -100.3425,
-   "nivel": "elevada",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): sin elevador ni escaleras eléctricas"
+   "ascensor": false
   },
   {
    "nombre": "Simón Bolívar",
@@ -98,11 +70,7 @@
    ],
    "lat": 25.69904,
    "lon": -100.34324,
-   "nivel": "elevada",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'Simón Bolívar metro station (Monterrey)', consultado 30/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): sin elevador ni escaleras eléctricas"
+   "ascensor": false
   },
   {
    "nombre": "Hospital",
@@ -111,11 +79,7 @@
    ],
    "lat": 25.69194,
    "lon": -100.34417,
-   "nivel": "elevada",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): sin elevador ni escaleras eléctricas"
+   "ascensor": false
   },
   {
    "nombre": "Edison",
@@ -124,11 +88,7 @@
    ],
    "lat": 25.68694,
    "lon": -100.33361,
-   "nivel": "elevada",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): sin elevador ni escaleras eléctricas"
+   "ascensor": false
   },
   {
    "nombre": "Central",
@@ -137,11 +97,7 @@
    ],
    "lat": 25.68694,
    "lon": -100.32444,
-   "nivel": "elevada",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): sin elevador ni escaleras eléctricas"
+   "ascensor": false
   },
   {
    "nombre": "Cuauhtémoc",
@@ -151,11 +107,7 @@
    ],
    "lat": 25.68611,
    "lon": -100.31694,
-   "nivel": "subterránea",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): solo escaleras eléctricas, sin elevador"
+   "ascensor": false
   },
   {
    "nombre": "Del Golfo",
@@ -164,11 +116,7 @@
    ],
    "lat": 25.68512,
    "lon": -100.30663,
-   "nivel": "elevada",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): sin elevador ni escaleras eléctricas"
+   "ascensor": false
   },
   {
    "nombre": "Félix U. Gómez",
@@ -178,11 +126,7 @@
    ],
    "lat": 25.68389,
    "lon": -100.29667,
-   "nivel": "elevada",
-   "ascensor": true,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): estación con elevador y escaleras eléctricas"
+   "ascensor": true
   },
   {
    "nombre": "Arena Monterrey",
@@ -191,11 +135,7 @@
    ],
    "lat": 25.68361,
    "lon": -100.28806,
-   "nivel": "elevada",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): sin elevador ni escaleras eléctricas"
+   "ascensor": false
   },
   {
    "nombre": "Y Griega",
@@ -204,11 +144,7 @@
    ],
    "lat": 25.6833222,
    "lon": -100.2793333,
-   "nivel": "elevada",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): sin elevador ni escaleras eléctricas"
+   "ascensor": false
   },
   {
    "nombre": "Eloy Cavazos",
@@ -217,11 +153,7 @@
    ],
    "lat": 25.68,
    "lon": -100.26417,
-   "nivel": "elevada",
-   "ascensor": true,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): estación con elevador y escaleras eléctricas"
+   "ascensor": true
   },
   {
    "nombre": "Lerdo de Tejada",
@@ -230,11 +162,7 @@
    ],
    "lat": 25.67972,
    "lon": -100.25278,
-   "nivel": "elevada",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): sin elevador ni escaleras eléctricas"
+   "ascensor": false
   },
   {
    "nombre": "Exposición",
@@ -243,11 +171,7 @@
    ],
    "lat": 25.67944,
    "lon": -100.24556,
-   "nivel": "elevada",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): sin elevador ni escaleras eléctricas"
+   "ascensor": false
   },
   {
    "nombre": "Sendero",
@@ -256,11 +180,7 @@
    ],
    "lat": 25.76861,
    "lon": -100.29278,
-   "nivel": "elevada",
-   "ascensor": true,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): estación con elevador y escaleras eléctricas"
+   "ascensor": true
   },
   {
    "nombre": "Santiago Tapia",
@@ -269,11 +189,7 @@
    ],
    "lat": 25.7592611,
    "lon": -100.2956778,
-   "nivel": "elevada",
-   "ascensor": true,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): estación con elevador y escaleras eléctricas"
+   "ascensor": true
   },
   {
    "nombre": "San Nicolás",
@@ -282,11 +198,7 @@
    ],
    "lat": 25.7526167,
    "lon": -100.29805,
-   "nivel": "elevada",
-   "ascensor": true,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): estación con elevador y escaleras eléctricas"
+   "ascensor": true
   },
   {
    "nombre": "Anáhuac",
@@ -295,11 +207,7 @@
    ],
    "lat": 25.74028,
    "lon": -100.3025,
-   "nivel": "elevada",
-   "ascensor": true,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): estación con elevador y escaleras eléctricas"
+   "ascensor": true
   },
   {
    "nombre": "Universidad",
@@ -308,11 +216,7 @@
    ],
    "lat": 25.72444,
    "lon": -100.30833,
-   "nivel": "elevada",
-   "ascensor": true,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): estación con elevador y escaleras eléctricas"
+   "ascensor": true
   },
   {
    "nombre": "Niños Héroes",
@@ -321,11 +225,7 @@
    ],
    "lat": 25.71722,
    "lon": -100.31111,
-   "nivel": "elevada",
-   "ascensor": true,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): estación con elevador y escaleras eléctricas"
+   "ascensor": true
   },
   {
    "nombre": "Regina",
@@ -334,11 +234,7 @@
    ],
    "lat": 25.7079,
    "lon": -100.3141,
-   "nivel": "subterránea",
-   "ascensor": true,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): estación con elevador y escaleras eléctricas"
+   "ascensor": true
   },
   {
    "nombre": "General Anaya",
@@ -347,11 +243,7 @@
    ],
    "lat": 25.69694,
    "lon": -100.31667,
-   "nivel": "subterránea",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): sin elevador ni escaleras eléctricas"
+   "ascensor": false
   },
   {
    "nombre": "Alameda",
@@ -360,11 +252,7 @@
    ],
    "lat": 25.67694,
    "lon": -100.31833,
-   "nivel": "subterránea",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): sin elevador ni escaleras eléctricas"
+   "ascensor": false
   },
   {
    "nombre": "Fundadores",
@@ -373,11 +261,7 @@
    ],
    "lat": 25.67267,
    "lon": -100.3197,
-   "nivel": "subterránea",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): solo escaleras eléctricas, sin elevador"
+   "ascensor": false
   },
   {
    "nombre": "Padre Mier",
@@ -386,11 +270,7 @@
    ],
    "lat": 25.66888,
    "lon": -100.31544,
-   "nivel": "subterránea",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): solo escaleras eléctricas, sin elevador"
+   "ascensor": false
   },
   {
    "nombre": "General I. Zaragoza",
@@ -400,11 +280,7 @@
    ],
    "lat": 25.66778,
    "lon": -100.31028,
-   "nivel": "subterránea",
-   "ascensor": false,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Wikipedia (en), 'List of Metrorrey stations', consultado 27/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): solo escaleras eléctricas, sin elevador"
+   "ascensor": false
   },
   {
    "nombre": "Santa Lucía",
@@ -413,11 +289,7 @@
    ],
    "lat": 25.67059,
    "lon": -100.29875,
-   "nivel": "elevada",
-   "ascensor": true,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Google Maps (ficha de la estación), consultado 30/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): estación con elevador y escaleras eléctricas"
+   "ascensor": true
   },
   {
    "nombre": "Colonia Obrera",
@@ -426,11 +298,7 @@
    ],
    "lat": 25.67837,
    "lon": -100.29765,
-   "nivel": "elevada",
-   "ascensor": true,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Google Maps (ficha de la estación), consultado 30/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): estación con elevador y escaleras eléctricas"
+   "ascensor": true
   },
   {
    "nombre": "Metalúrgicos",
@@ -439,11 +307,7 @@
    ],
    "lat": 25.6899957,
    "lon": -100.2961068,
-   "nivel": "elevada",
-   "ascensor": true,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Google Maps (ficha de la estación), consultado 30/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): estación con elevador y escaleras eléctricas"
+   "ascensor": true
   },
   {
    "nombre": "Colonia Moderna",
@@ -452,11 +316,7 @@
    ],
    "lat": 25.7002705,
    "lon": -100.2928601,
-   "nivel": "elevada",
-   "ascensor": true,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Google Maps (ficha de la estación), consultado 30/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): estación con elevador y escaleras eléctricas"
+   "ascensor": true
   },
   {
    "nombre": "Ruiz Cortines",
@@ -465,11 +325,7 @@
    ],
    "lat": 25.70326,
    "lon": -100.28866,
-   "nivel": "elevada",
-   "ascensor": true,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Google Maps (ficha de la estación), consultado 30/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): estación con elevador y escaleras eléctricas"
+   "ascensor": true
   },
   {
    "nombre": "Los Ángeles",
@@ -478,11 +334,7 @@
    ],
    "lat": 25.70718,
    "lon": -100.28317,
-   "nivel": "elevada",
-   "ascensor": true,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Google Maps (ficha de la estación), consultado 30/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): estación con elevador y escaleras eléctricas"
+   "ascensor": true
   },
   {
    "nombre": "Hospital Metropolitano",
@@ -491,11 +343,7 @@
    ],
    "lat": 25.7139444,
    "lon": -100.2733165,
-   "nivel": "elevada",
-   "ascensor": true,
-   "ascensor_verificado": true,
-   "fuente_coordenadas": "Google Maps (ficha de la estación), consultado 30/11/2026",
-   "fuente_ascensor": "Plano oficial de Metrorrey ('Mapa de Red'): estación con elevador y escaleras eléctricas"
+   "ascensor": true
   }
  ]
 }
