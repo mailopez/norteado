@@ -20,9 +20,8 @@ def crear_red():
 
     # agregamos aristas con peso el tiempo de viaje y la linea
     # lluvia = minutos de mas que tarda el tramo si llueve
-    datos_lluvia = leer("lluvia.json")
     for c in leer("conexiones.json")["conexiones"]:
         redMetro.add_edge(c["desde"], c["hasta"], weight=c["minutos"], linea=c["linea"],
-                          lluvia=minutos_extra_lluvia(c["metros"], datos_lluvia))
+                          lluvia=minutos_extra_lluvia(c["metros"]))
 
     return redMetro

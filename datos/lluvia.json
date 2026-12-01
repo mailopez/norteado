@@ -1,6 +1,0 @@
-{
- "velocidad_normal_kmh": 80,
- "velocidad_lluvia_kmh": 50,
- "aceleracion_ms2": 1.0,
- "frenado_ms2": 1.0
-}
