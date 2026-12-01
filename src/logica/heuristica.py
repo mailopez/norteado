@@ -15,5 +15,5 @@ def heuristica(redMetro, estacion1, estacion2):
     d_long = math.radians(long2 - long1) * math.cos(math.radians((lat1 + lat2) / 2))
     distancia = 6371 * math.sqrt(d_lat ** 2 + d_long ** 2)
 
-    # pasamos los km a minutos yendo a la velocidad maxima
+    #convertimos la distancia a minutos, con la velocidad maxima
     return (60 / VELOCIDAD_MAX_KMH) * distancia

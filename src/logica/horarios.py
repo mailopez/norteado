@@ -12,6 +12,7 @@ def abierto(fecha, horarios):
     return apertura <= fecha.strftime("%H:%M") < cierre
 
 
+#creamos funcion que nos dice el tiempo de espera en minutos para una línea, día y hora
 def tiempoEspera(fechaExac, linea, horarios):
     # de media esperas la mitad de lo que tarda en pasar el tren
     # si a esa hora no hay metro devolvemos None

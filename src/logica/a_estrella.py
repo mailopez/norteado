@@ -7,19 +7,24 @@ from src.logica.horarios import tiempoEspera
 from src.logica.modelos import Parada, Ruta
 
 
+#implementamos el algoritmo A*
 def rutaMasCorta(redMetro, horarios, estacion1, estacion2, fechaExac, preferencia, llueve=False):
     def h(estacion):
         return heuristica(redMetro, estacion, estacion2)
 
-    # la raiz es la estacion de salida, todavia sin linea
-    # g = coste para el A* y t = minutos reales del viaje
+    #creamos el nodo raiz del arbol de busqueda, con la estacion de inicio. La g es el tiempo real, y la f es la g mas la heuristica. cerrado nos dice si el nodo ya fue expandido o no
+    # la raiz todavia no tiene linea, y t son los minutos reales del viaje
     raiz = Node(estacion1, linea=None, g=0, t=0, f=h(estacion1), cerrado=True)
+    #llamamos a una funcion auxiliar
     return rutaMasCortaAux(redMetro, horarios, raiz, estacion2, fechaExac, preferencia, raiz, h, llueve)
 
 
+#funcion auxiliar que implementa el algoritmo A* de manera recursiva
 def rutaMasCortaAux(redMetro, horarios, estacionact, estacionfin, fechaExac, preferencia, raiz, h, llueve):
+    #tiempo acumulado hasta la estacion actual
     g0 = estacionact.g
     t0 = estacionact.t
+    #recorremos los vecinos de la estacion actual
     for vecino in redMetro.neighbors(estacionact.name):
         linea_vecino = redMetro[estacionact.name][vecino]["linea"]
         tramo = redMetro[estacionact.name][vecino]["weight"]
@@ -61,26 +66,30 @@ def rutaMasCortaAux(redMetro, horarios, estacionact, estacionfin, fechaExac, pre
             t1 = t0 + tramo
             estbase = estacionact
 
-        # miramos si ya teniamos esa estacion en esa linea
-        # (la raiz vale para cualquier linea porque volver a la salida nunca compensa)
+        #buscamos si el vecino ya fue añadido (en esa misma linea)
+        # la raiz vale para cualquier linea porque volver a la salida nunca compensa
         e = find(raiz, lambda n: n.name == vecino and (n.linea == linea_vecino or n is raiz))
         if e is not None:
+            #miramos si el tiempo acumulado es menor que el existente
             if e.cerrado or g1 >= e.g:
                 continue
-            # el camino nuevo es mejor, quitamos el viejo del arbol
+            #si lo es borramos el original y lo añadimos en el nuevo camino
             e.parent = None
         Node(vecino, linea=linea_vecino, parent=estbase, g=g1, t=t1, f=g1 + h(vecino),
              cerrado=False, espera_inicial=espera_inicial)
 
-    # las hojas abiertas son la lista de abiertos
+    #obtenemos las hojas abiertas
     hojas_abiertas = [n for n in raiz.leaves if not n.cerrado]
     if not hojas_abiertas:
         return None
+    #tomamos la hoja con menor f
     actual = min(hojas_abiertas, key=lambda n: n.f)
     actual.cerrado = True
 
+    #si estamos en la estación final, retornamos el nodo actual
     if actual.name == estacionfin:
         return actual
+    #si no es el caso, llamamos a la función recursivamente con el nodo actual
     return rutaMasCortaAux(redMetro, horarios, actual, estacionfin, fechaExac, preferencia, raiz, h, llueve)
 
 
