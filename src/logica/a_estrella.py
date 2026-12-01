@@ -13,8 +13,7 @@ def rutaMasCorta(redMetro, horarios, estacion1, estacion2, fechaExac, preferenci
         return heuristica(redMetro, estacion, estacion2)
 
     #creamos el nodo raiz del arbol de busqueda, con la estacion de inicio. La g es el tiempo real, y la f es la g mas la heuristica. cerrado nos dice si el nodo ya fue expandido o no
-    # la raiz todavia no tiene linea, y t son los minutos reales del viaje
-    raiz = Node(estacion1, linea=None, g=0, t=0, f=h(estacion1), cerrado=True)
+    raiz = Node(estacion1, linea=None, g=0, f=h(estacion1), cerrado=True)
     #llamamos a una funcion auxiliar
     return rutaMasCortaAux(redMetro, horarios, raiz, estacion2, fechaExac, preferencia, raiz, h, llueve)
 
@@ -23,7 +22,6 @@ def rutaMasCorta(redMetro, horarios, estacion1, estacion2, fechaExac, preferenci
 def rutaMasCortaAux(redMetro, horarios, estacionact, estacionfin, fechaExac, preferencia, raiz, h, llueve):
     #tiempo acumulado hasta la estacion actual
     g0 = estacionact.g
-    t0 = estacionact.t
     #recorremos los vecinos de la estacion actual
     for vecino in redMetro.neighbors(estacionact.name):
         linea_vecino = redMetro[estacionact.name][vecino]["linea"]
@@ -32,7 +30,7 @@ def rutaMasCortaAux(redMetro, horarios, estacionact, estacionfin, fechaExac, pre
             # con lluvia los trenes van como mucho a 50 km/h y el tramo tarda mas
             tramo += redMetro[estacionact.name][vecino]["lluvia"]
         # la espera depende de la hora a la que llegas a la estacion, no de la de salida
-        momento = fechaExac + timedelta(minutes=t0)
+        momento = fechaExac + timedelta(minutes=g0)
         espera_inicial = 0
 
         if estacionact.linea is None:
@@ -42,7 +40,6 @@ def rutaMasCortaAux(redMetro, horarios, estacionact, estacionfin, fechaExac, pre
                 continue
             espera_inicial = espera
             g1 = g0 + espera + tramo
-            t1 = t0 + espera + tramo
             estbase = estacionact
         elif linea_vecino != estacionact.linea:
             # trasbordo: andar hasta el otro anden + esperar el tren de la otra linea
@@ -53,17 +50,15 @@ def rutaMasCortaAux(redMetro, horarios, estacionact, estacionfin, fechaExac, pre
                 continue
             extra = redMetro.nodes[estacionact.name]["trasbordo"] + espera
             g1 = g0 + extra + tramo
-            t1 = t0 + extra + tramo
             # metemos un nodo "trasbordo" en el arbol para saber luego donde se cambia
             estbase = find(raiz, lambda n: n.parent is estacionact and n.name == "trasbordo"
                            and n.linea == linea_vecino)
             if estbase is None:
                 estbase = Node("trasbordo", linea=linea_vecino, parent=estacionact, minutos=extra,
-                               g=g0 + extra, t=t0 + extra, f=0, cerrado=True)
+                               g=g0 + extra, f=0, cerrado=True)
         else:
             # misma linea, solo se suma el tramo
             g1 = g0 + tramo
-            t1 = t0 + tramo
             estbase = estacionact
 
         #buscamos si el vecino ya fue añadido (en esa misma linea)
@@ -75,7 +70,7 @@ def rutaMasCortaAux(redMetro, horarios, estacionact, estacionfin, fechaExac, pre
                 continue
             #si lo es borramos el original y lo añadimos en el nuevo camino
             e.parent = None
-        Node(vecino, linea=linea_vecino, parent=estbase, g=g1, t=t1, f=g1 + h(vecino),
+        Node(vecino, linea=linea_vecino, parent=estbase, g=g1, f=g1 + h(vecino),
              cerrado=False, espera_inicial=espera_inicial)
 
     #obtenemos las hojas abiertas
@@ -109,9 +104,9 @@ def construir_ruta(redMetro, final, preferencia):
             minuto = camino[i + 1].espera_inicial
         else:
             linea = nodo.linea
-            minuto = nodo.t
+            minuto = nodo.g
         paradas.append(Parada(nodo.name, linea, redMetro.nodes[nodo.name]["ascensor"], round(minuto, 1)))
-    return Ruta(paradas, round(final.t), preferencia)
+    return Ruta(paradas, round(final.g), preferencia)
 
 
 def a_estrella(redMetro, horarios, origen, destino, preferencia, fecha_hora, llueve=False):
