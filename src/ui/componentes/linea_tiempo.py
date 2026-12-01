@@ -33,14 +33,14 @@ def fila(parada, tipo, color_barra, numero):
         ft.Container(width=4, height=alto_barra, bgcolor=color_barra),
     ], spacing=0, width=30, horizontal_alignment=ft.CrossAxisAlignment.CENTER)
 
-    minuto = f"min {parada.minuto:g}"
+    minuto = f"min {round(parada.minuto)}"
     if tipo == "salida":
         antes, detalle = "Salida", f"Sube a la Línea {parada.linea}"
     elif tipo == "llegada":
         antes, detalle = f"Llegada · {minuto}", ""
     elif tipo == "transbordo":
         antes = f"Transbordo · {minuto}"
-        detalle = f"Cambia a la Línea {parada.transbordo_a} · +{parada.minutos_transbordo:g} min"
+        detalle = f"Cambia a la Línea {parada.transbordo_a} · +{round(parada.minutos_transbordo)} min"
     else:
         antes, detalle = "", ""
 
