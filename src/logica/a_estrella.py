@@ -7,18 +7,17 @@ from src.logica.horarios import tiempoEspera
 from src.logica.modelos import Parada, Ruta
 
 
-def rutaMasCorta(redMetro, horarios, estacion1, estacion2, fechaExac, preferencia,
-                 traza=None, llueve=False):
+def rutaMasCorta(redMetro, horarios, estacion1, estacion2, fechaExac, preferencia, llueve=False):
     def h(estacion):
         return heuristica(redMetro, estacion, estacion2)
 
     # la raiz es la estacion de salida, todavia sin linea
     # g = coste para el A* y t = minutos reales del viaje
     raiz = Node(estacion1, linea=None, g=0, t=0, f=h(estacion1), cerrado=True)
-    return rutaMasCortaAux(redMetro, horarios, raiz, estacion2, fechaExac, preferencia, raiz, h, traza, llueve)
+    return rutaMasCortaAux(redMetro, horarios, raiz, estacion2, fechaExac, preferencia, raiz, h, llueve)
 
 
-def rutaMasCortaAux(redMetro, horarios, estacionact, estacionfin, fechaExac, preferencia, raiz, h, traza, llueve):
+def rutaMasCortaAux(redMetro, horarios, estacionact, estacionfin, fechaExac, preferencia, raiz, h, llueve):
     g0 = estacionact.g
     t0 = estacionact.t
     for vecino in redMetro.neighbors(estacionact.name):
@@ -80,17 +79,9 @@ def rutaMasCortaAux(redMetro, horarios, estacionact, estacionfin, fechaExac, pre
     actual = min(hojas_abiertas, key=lambda n: n.f)
     actual.cerrado = True
 
-    if traza is not None:
-        # esto solo lo usa herramientas/traza_astar.py para sacar las tablas de la memoria
-        abiertos = [(n, n.g, n.f - n.g) for n in hojas_abiertas if n is not actual]
-        abiertos.sort(key=lambda x: x[1] + x[2])
-        cerrados = [n for n in raiz.descendants if n.cerrado and n.name != "trasbordo" and n is not actual]
-        traza.append({"actual": (actual, actual.g, actual.f - actual.g),
-                      "abiertos": abiertos, "cerrados": cerrados})
-
     if actual.name == estacionfin:
         return actual
-    return rutaMasCortaAux(redMetro, horarios, actual, estacionfin, fechaExac, preferencia, raiz, h, traza, llueve)
+    return rutaMasCortaAux(redMetro, horarios, actual, estacionfin, fechaExac, preferencia, raiz, h, llueve)
 
 
 def construir_ruta(redMetro, final, preferencia):
@@ -114,9 +105,9 @@ def construir_ruta(redMetro, final, preferencia):
     return Ruta(paradas, round(final.t), preferencia)
 
 
-def a_estrella(redMetro, horarios, origen, destino, preferencia, fecha_hora, traza=None, llueve=False):
+def a_estrella(redMetro, horarios, origen, destino, preferencia, fecha_hora, llueve=False):
     # esta es la que llama la app, devuelve la Ruta o None si no hay (por ejemplo metro cerrado)
-    final = rutaMasCorta(redMetro, horarios, origen, destino, fecha_hora, preferencia, traza, llueve)
+    final = rutaMasCorta(redMetro, horarios, origen, destino, fecha_hora, preferencia, llueve)
     if final is None:
         return None
     return construir_ruta(redMetro, final, preferencia)
