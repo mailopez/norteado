@@ -136,7 +136,7 @@ def vista_inicio(app):
     if servicio["abierto"] and app.simular_lluvia:
         detalle = "Lluvia simulada"
     elif servicio["abierto"] and llueve:
-        detalle = "Llueve · va más despacio"
+        detalle = "Llueve, va más despacio"
     tarjeta_servicio = tema.tarjeta(ft.Column([
         ft.Row([tema.antetitulo("Servicio" if es_ahora else f"Servicio {momento:%H:%M}"),
                 boton_clima], alignment=ft.MainAxisAlignment.SPACE_BETWEEN),

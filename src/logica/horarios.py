@@ -34,5 +34,5 @@ def estado_servicio(fecha, horarios):
 
     frecuencias = horarios["frecuencia_min"].values()
     texto = f"Cada {min(frecuencias):.0f}-{max(frecuencias):.0f} min"
-    detalle = (festivo + " · " if festivo else "Abierto · ") + "hasta " + cierre_texto
+    detalle = (festivo + ", " if festivo else "Abierto, ") + "hasta las " + cierre_texto
     return {"abierto": True, "texto": texto, "detalle": detalle}
